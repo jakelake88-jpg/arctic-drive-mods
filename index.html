@@ -31,13 +31,14 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 </head>
 <body><main>
 <h1>Arctic Drive mods</h1>
-<p>Zombies under the snow, bandits on the road, and a few extras. One file installs them all.</p>
+<p>Zombies under the snow, bandits on the road, a snowboard, a tow rope and a few extras. One file installs them all.</p>
 <a class="get" href="https://github.com/jakelake88-jpg/arctic-drive-mods/releases/latest/download/ArcticDriveMods-Setup.exe">Download the installer</a>
 <p class="soft">Windows, 51 MB, 30 December 2026. Made for game version 0.25.1. These are early versions.</p>
 
 <h2>What you get</h2>
 <div class="mod"><img src="img/zombies.png" alt=""><div><h3>Arctic Zombies</h3><p>They hide in the snow, stand in the road and lurk in houses, and they come to noise. Fight them with a crowbar, axe, bat or knife, found among the loot.</p><p class="soft">Everybody in the game needs it.</p></div></div>
-<div class="mod"><img src="img/bandits.png" alt=""><div><h3>Arctic Bandits</h3><p>Roadblocks, car thieves, and patched-together cars that chase and ram you. Their bullets hurt as much as yours. You can shoot from your car, even while driving.</p><p class="soft">Everybody in the game needs it.</p></div></div>
+<div class="mod"><img src="img/bandits.png" alt=""><div><h3>Arctic Bandits</h3><p>Roadblocks, car thieves, and patched-together cars that chase and ram you, and try to run you over on foot. Their bullets hurt as much as yours. You can shoot from your car, even while driving.</p><p class="soft">Everybody in the game needs it.</p></div></div>
+<div class="mod"><img src="img/sleds.png" alt=""><div><h3>Arctic Sleds</h3><p>A snowboard for the hills, and a tow rope that ties any two things together: tow a car, drag cargo, or ride behind a friend.</p><p>Other players can't see your ropes yet, or the board while you ride it.</p><p class="soft">Everybody in the game should have it.</p></div></div>
 <div class="mod"><img src="img/gearbox.png" alt=""><div><h3>Arctic Gearbox</h3><p>A button for every gear, for an H-shifter or racing rig. Set them in the game under Settings &gt; Controls.</p><p class="soft">Only for whoever wants it.</p></div></div>
 <div class="mod"><img src="img/moreplayers.png" alt=""><div><h3>More Players</h3><p>Up to 8 people in one game instead of 4.</p><p class="soft">Only the host needs it. Not yet tried with 5 real players.</p></div></div>
 
@@ -61,7 +62,29 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 <ul>
 <li><kbd>F6</kbd> gives you a melee weapon without looking for one, or swaps it for the next</li>
 <li><kbd>Left click</kbd> swings, <kbd>F</kbd> shoves</li>
+<li><kbd>B</kbd> gets on and off the snowboard, <kbd>N</kbd> puts it on your back or takes it off</li>
+<li><kbd>T</kbd> ties, unties, holds on to and lets go of the rope</li>
 </ul>
+
+<h2>Snowboarding behind a car</h2>
+<ol>
+<li>Carry a snowboard and a tow rope. You find them among the loot or make them at a tool bench; the board needs a tools blueprint.</li>
+<li>Stand close behind a parked vehicle with no trailer, at its tow hook, and press <kbd>T</kbd>.</li>
+<li>Press <kbd>B</kbd> to get on the board. You are holding the other end of the rope.</li>
+<li>The driver sets off gently. If they shoot off, the rope snaps.</li>
+<li>Steer with <kbd>A</kbd> and <kbd>D</kbd>, brake with <kbd>S</kbd>, and jump with the jump key. <kbd>T</kbd> lets go.</li>
+</ol>
+
+<p>Press <kbd>N</kbd> to carry the snowboard on your back. It leaves your bag, so it takes up no room, and <kbd>B</kbd> rides it straight from there. It is saved with your game.</p>
+
+<h2>Tying two things together</h2>
+<ol>
+<li>Hold the rope, look at the first thing and press <kbd>T</kbd>: a vehicle's tow hook or front bumper, cargo, an engine, a wheel.</li>
+<li>Look at the second thing, up to 9 metres away, and press <kbd>T</kbd> again. The rope is tied.</li>
+<li>To tow a car, let go of its handbrake first. It steers itself along the rope.</li>
+<li>To untie, look at either end and press <kbd>T</kbd>.</li>
+</ol>
+<p>Only snapping wears a rope. The third snap uses it up.</p>
 
 <h2>Rammed by bandits?</h2>
 <p>It works like any other crash: your car gets dented and the engine usually stalls. Start it again and get going, or they get out and shoot. For softer hits, set <code>GentleHits = true</code> in <code>BepInEx\config\arcticbandits.cfg</code> in the game folder, then restart the game.</p>
@@ -72,6 +95,6 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-si
 
 <footer>
 <p>These mods were made with the help of AI. They are not made or approved by the makers of Arctic Drive, and contain none of the game's files. The installer includes <a href="https://github.com/BepInEx/BepInEx">BepInEx</a>, a free mod loader under the LGPL 2.1.</p>
-<p>To check your download, its SHA-256 is <code>7ebbd2f805f6de9faff17f675aefb4d6b95fcdc74339268b01d6fae1b1788551</code></p>
+<p>To check your download, its SHA-256 is <code>146c4e3b16b2f694110f9f4899731d9ef7a2fc28df1e7f5c2231155b15eca23f</code></p>
 </footer>
 </main></body></html>
