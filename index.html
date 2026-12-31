@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Arctic Drive mods</title>
+<link rel="icon" href="img/zombies.png">
+<style>
+:root{--bg:#eef2f5;--ink:#17232d;--soft:#516270;--line:#cbd5dd;--card:#fff;--go:#a8321f;--goink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#121a21;--ink:#e6edf2;--soft:#9fb0bd;--line:#2c3944;--card:#1a242d;--go:#d9573f;--goink:#180a07}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 16px 72px}
+h1{font-size:clamp(2.1rem,7vw,3.2rem);line-height:1.08;margin:0 0 14px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.35rem;margin:52px 0 14px}
+p{margin:0 0 14px}
+.soft{color:var(--soft)}
+.get{display:inline-block;background:var(--go);color:var(--goink);font-weight:650;text-decoration:none;padding:14px 24px;border-radius:6px;margin:10px 0 8px}
+.get:hover{filter:brightness(1.1)} a{color:inherit} :focus-visible{outline:3px solid var(--go);outline-offset:3px}
+.mod{display:grid;grid-template-columns:88px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.mod img{width:88px;height:88px;border-radius:6px;display:block}
+.mod h3{margin:0 0 4px;font-size:1.1rem}.mod p{margin:0 0 4px}
+ol,ul{padding-left:22px;margin:0}li{margin:0 0 9px}
+kbd{font:600 .85em/1 Consolas,monospace;border:1px solid var(--line);background:var(--card);border-radius:4px;padding:3px 7px}
+code{font:.85em/1.5 Consolas,monospace;overflow-wrap:anywhere}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:.9rem;color:var(--soft)}
+@media (max-width:460px){.mod{grid-template-columns:56px 1fr;gap:14px}.mod img{width:56px;height:56px}}
+</style>
+</head>
+<body><main>
+<h1>Arctic Drive mods</h1>
+<p>Zombies under the snow, bandits on the road, and a few extras. One file installs them all.</p>
+<a class="get" href="https://github.com/jakelake88-jpg/arctic-drive-mods/releases/latest/download/ArcticDriveMods-Setup.exe">Download the installer</a>
+<p class="soft">Windows, 51 MB, 30 December 2026. Made for game version 0.25.1. These are early versions.</p>
+
+<h2>What you get</h2>
+<div class="mod"><img src="img/zombies.png" alt=""><div><h3>Arctic Zombies</h3><p>They hide in the snow, stand in the road and lurk in houses, and they come to noise. Fight them with a crowbar, axe, bat or knife, found among the loot.</p><p class="soft">Everybody in the game needs it.</p></div></div>
+<div class="mod"><img src="img/bandits.png" alt=""><div><h3>Arctic Bandits</h3><p>Roadblocks, car thieves, and patched-together cars that chase and ram you. Their bullets hurt as much as yours. You can shoot from your car, even while driving.</p><p class="soft">Everybody in the game needs it.</p></div></div>
+<div class="mod"><img src="img/gearbox.png" alt=""><div><h3>Arctic Gearbox</h3><p>A button for every gear, for an H-shifter or racing rig. Set them in the game under Settings &gt; Controls.</p><p class="soft">Only for whoever wants it.</p></div></div>
+<div class="mod"><img src="img/moreplayers.png" alt=""><div><h3>More Players</h3><p>Up to 8 people in one game instead of 4.</p><p class="soft">Only the host needs it. Not yet tried with 5 real players.</p></div></div>
+
+<h2>Installing</h2>
+<ol>
+<li>Close the game and run the file. It finds the game by itself and copies your saves to Documents first.</li>
+<li>Windows may say "Windows protected your PC", because the file is home-made and not signed. If you trust whoever sent you here, choose More info, then Run anyway.</li>
+<li>Pick your mods and press Install.</li>
+<li>Start the game. The first start takes several minutes and needs the internet, so let it finish.</li>
+</ol>
+
+<h2>Playing together</h2>
+<ul>
+<li>Everybody needs the same versions of these mods, except Gearbox and More Players. When there is an update, you all have to install it.</li>
+<li>The host's settings decide how many zombies and bandits there are.</li>
+<li>Bigger groups meet more bandits at roadblocks.</li>
+<li>So far this was only tested on one PC, not with several real players. If something looks wrong when you play together, say so.</li>
+</ul>
+
+<h2>Keys</h2>
+<ul>
+<li><kbd>F6</kbd> gives you a melee weapon without looking for one, or swaps it for the next</li>
+<li><kbd>Left click</kbd> swings, <kbd>F</kbd> shoves</li>
+</ul>
+
+<h2>Rammed by bandits?</h2>
+<p>It works like any other crash: your car gets dented and the engine usually stalls. Start it again and get going, or they get out and shoot. For softer hits, set <code>GentleHits = true</code> in <code>BepInEx\config\arcticbandits.cfg</code> in the game folder, then restart the game.</p>
+
+<h2>Updating and removing</h2>
+<p>To update, download the file again and run it over the old version. Your settings stay. To get rid of the mods, run the same file and press Remove mods.</p>
+<p>If something goes wrong, send the file <code>BepInEx\LogOutput.log</code> from the game folder to whoever sent you here.</p>
+
+<footer>
+<p>These mods were made with the help of AI. They are not made or approved by the makers of Arctic Drive, and contain none of the game's files. The installer includes <a href="https://github.com/BepInEx/BepInEx">BepInEx</a>, a free mod loader under the LGPL 2.1.</p>
+<p>To check your download, its SHA-256 is <code>7ebbd2f805f6de9faff17f675aefb4d6b95fcdc74339268b01d6fae1b1788551</code></p>
+</footer>
+</main></body></html>
